@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>EDUFAIR 2026 - SMK Plus Darussurur</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      background:#050816;
+      color:white;
+      overflow-x:hidden;
+      font-family:Arial, sans-serif;
+    }
+
+    .glow{
+      text-shadow:0 0 10px #00f7ff,
+                  0 0 20px #00f7ff,
+                  0 0 40px #00f7ff;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.05);
+      border:1px solid rgba(255,255,255,0.1);
+      backdrop-filter:blur(10px);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+      box-shadow:0 0 20px cyan;
+    }
+
+    .network-bg{
+      position:fixed;
+      width:100%;
+      height:100%;
+      background-image:
+      linear-gradient(rgba(0,255,255,0.05) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(0,255,255,0.05) 1px, transparent 1px);
+      background-size:40px 40px;
+      z-index:-1;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="network-bg"></div>
+
+<!-- Navbar -->
+<nav class="flex justify-between items-center p-5 bg-black/30 backdrop-blur-md sticky top-0 z-50">
+  <h1 class="text-2xl font-bold glow">TJKT EDUFAIR 2026</h1>
+
+  <div class="space-x-5 hidden md:flex">
+    <a href="#about" class="hover:text-cyan-400">Tentang</a>
+    <a href="#project" class="hover:text-cyan-400">Project</a>
+    <a href="#gallery" class="hover:text-cyan-400">Gallery</a>
+    <a href="#contact" class="hover:text-cyan-400">Kontak</a>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="min-h-screen flex flex-col justify-center items-center text-center px-5">
+
+  <h2 class="text-5xl md:text-7xl font-bold glow mb-5">
+    EDUFAIR 2026
+  </h2>
+
+  <p class="text-xl md:text-2xl text-cyan-300 mb-3">
+    SMK Plus Darussurur
+  </p>
+
+  <p class="max-w-2xl text-gray-300 mb-8">
+    Pameran Teknologi dan Inovasi
+    Teknik Jaringan Komputer dan Telekomunikasi
+  </p>
+
+  <div class="flex gap-5 flex-wrap justify-center">
+    <a href="#project"
+      class="bg-cyan-500 hover:bg-cyan-400 px-8 py-3 rounded-full font-bold text-black">
+      Explore Project
+    </a>
+
+    <a href="#contact"
+      class="border border-cyan-400 hover:bg-cyan-400 hover:text-black px-8 py-3 rounded-full">
+      Hubungi Kami
+    </a>
+  </div>
+
+</section>
+
+<!-- About -->
+<section id="about" class="py-20 px-8">
+
+  <h2 class="text-4xl font-bold text-center glow mb-10">
+    Tentang TJKT
+  </h2>
+
+  <div class="max-w-5xl mx-auto card rounded-3xl p-10">
+    <p class="text-gray-300 leading-8 text-lg">
+      Teknik Jaringan Komputer dan Telekomunikasi (TJKT)
+      merupakan jurusan yang mempelajari jaringan komputer,
+      server, fiber optik, cyber security, mikrotik,
+      Cisco, cloud computing, dan teknologi digital modern.
+    </p>
+  </div>
+
+</section>
+
+<!-- Project -->
+<section id="project" class="py-20 px-8">
+
+  <h2 class="text-4xl font-bold text-center glow mb-14">
+    Showcase Project
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+
+    <div class="card p-8 rounded-3xl">
+      <h3 class="text-2xl font-bold text-cyan-400 mb-4">
+        Mikrotik Network
+      </h3>
+
+      <p class="text-gray-300">
+        Konfigurasi jaringan modern menggunakan RouterOS Mikrotik.
+      </p>
+    </div>
+
+    <div class="card p-8 rounded-3xl">
+      <h3 class="text-2xl font-bold text-cyan-400 mb-4">
+        Fiber Optik
+      </h3>
+
+      <p class="text-gray-300">
+        Instalasi dan simulasi jaringan fiber optik modern.
+      </p>
+    </div>
+
+    <div class="card p-8 rounded-3xl">
+      <h3 class="text-2xl font-bold text-cyan-400 mb-4">
+        Cyber Security
+      </h3>
+
+      <p class="text-gray-300">
+        Simulasi keamanan jaringan dan penetration testing.
+      </p>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="py-20 px-8">
+
+  <h2 class="text-4xl font-bold text-center glow mb-14">
+    Gallery Kegiatan
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+
+    <img src="images/lab.jpg"
+      class="rounded-3xl hover:scale-105 duration-300">
+
+    <img src="images/siswa.jpg"
+      class="rounded-3xl hover:scale-105 duration-300">
+
+    <img src="images/jaringan.jpg"
+      class="rounded-3xl hover:scale-105 duration-300">
+
+  </div>
+
+</section>
+
+<!-- Countdown -->
+<section class="py-20 text-center">
+
+  <h2 class="text-4xl font-bold glow mb-10">
+    Countdown EDUFAIR 2026
+  </h2>
+
+  <div id="countdown"
+    class="text-5xl font-bold text-cyan-400">
+    Loading...
+  </div>
+
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-20 px-8">
+
+  <h2 class="text-4xl font-bold text-center glow mb-10">
+    Kontak
+  </h2>
+
+  <div class="max-w-4xl mx-auto card p-10 rounded-3xl text-center">
+
+    <p class="text-xl mb-4">
+      SMK Plus Darussurur
+    </p>
+
+    <p class="text-gray-300 mb-6">
+      Jurusan Teknik Jaringan Komputer dan Telekomunikasi
+    </p>
+
+    <a href="https://wa.me/628815202868"
+  	target="_blank"
+ 	class="bg-green-500 hover:bg-green-400 px-8 py-3 rounded-full text-black font-bold">
+  	Chat Admin (Novi)
+    </a>
+
+  </div>
+
+</section>
+
+<!-- Footer -->
+<footer class="text-center py-10 border-t border-cyan-900">
+
+  <p class="text-gray-400">
+    © 2026 SMK Plus Darussurur - TJKT EDUFAIR
+  </p>
+
+</footer>
+
+<script>
+
+const targetDate = new Date("May 23, 2026 08:00:00").getTime();
+
+const countdown = setInterval(function(){
+
+  const now = new Date().getTime();
+
+  const distance = targetDate - now;
+
+  const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((distance % (1000 * 60 * 60 * 24))
+  / (1000 * 60 * 60));
+
+  const minutes = Math.floor((distance % (1000 * 60 * 60))
+  / (1000 * 60));
+
+  const seconds = Math.floor((distance % (1000 * 60))
+  / 1000);
+
+  document.getElementById("countdown").innerHTML =
+  days + " Hari "
+  + hours + " Jam "
+  + minutes + " Menit "
+  + seconds + " Detik ";
+
+},1000);
+
+</script>
+
+</body>
+</html>
